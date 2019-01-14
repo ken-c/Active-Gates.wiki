@@ -16,8 +16,8 @@ Recently, there have been unverified reports of a strange occurrence in a far-aw
 
 ### Summary
 
-- Early game: Gates will allow player to set up exploration staging areas
-- Mid game: Jumping between colonies (1k crew, need to survey to find location)
+- Early game: A gate will appear randomly, allowing player to have an exploration staging area
+- Mid game: Allow player to jump between a system or two of their choice and the Core
 - End game: Player is already god, let them set up some of their own jump gates wherever they want
 
 ### What the mod does (could do)
