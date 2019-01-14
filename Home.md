@@ -23,10 +23,14 @@ Recently, there have been unverified reports of a strange occurrence in a far-aw
 
 #### How
 
-Phase 1 (early game): Allow player to have a staging area for exploration early, and introduce the mod, by creating an event that leads the player to discover an active jump gate out near the fringe and then activates a jump gate in the Core. 
-
 TODO need some way to explain why nobody else seems to care about the newly active gate.
 
-Phase 2 (mid game): Allow player to activate jump gates of their choosing so they can get to their colonies more easily. 
+**Phase 1 (early game):** Create a staging area for exploration introduce the mod by creating an event that leads the player to discover an active jump gate out near the fringe and then activates a jump gate in the Core. 
 
-Phase 3 (end game): Allow player to haul jump gates to any location they want.
+**Phase 2 (mid game):** Allow player to activate 1 jump gate at a location of their choosing so they can get to their colonies more easily. 
+
+<span style="color:orange">TO REVIEW - what about players who don't create colonies?</span> When player has a colony that delivers a net income of >25,000c in a month, they receive a new exploration mission. Upon arriving at the destination, they find the material required to reactivate a single jump gate.
+
+**Phase 3 (end game):** Allow player to haul jump gates to any location they want.
+
+<span style="color:orange">TO REVIEW</span> What is considered lategame? 3 colonies making 30k+ each? Having a fleet supply cost of over 350 in a single month? Winning a solo fight where the enemy has a deployment cost of at least 100 supplies?
