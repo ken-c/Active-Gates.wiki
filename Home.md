@@ -21,3 +21,12 @@ Recently, there have been unverified reports of a strange occurrence in a far-aw
 - Early-game: Gates will allow player to set up exploration staging areas
 - Mid-game: Jumping between colonies (1k crew, need to survey to find location)
 
+#### How
+
+Phase 1 (early game): Allow player to have a staging area for exploration early, and introduce the mod, by creating an event that leads the player to discover an active jump gate out near the fringe and then activates a jump gate in the Core. 
+
+TODO need some way to explain why nobody else seems to care about the newly active gate.
+
+Phase 2 (mid game): Allow player to activate jump gates of their choosing so they can get to their colonies more easily. 
+
+Phase 3 (end game): Allow player to haul jump gates to any location they want.
