@@ -11,8 +11,13 @@ Recently, there have been unverified reports of a strange occurrence in a far-aw
 
 ### Goals and Functionality
 
-- Goal: reduce tedium of repeating the same hyperspace routes to babysit colonies.
-
-
+#### Goals
+- Goal: reduce tedium of repeating the same hyperspace routes
 - Goal: do not disturb the overall gameplay loops, do not make exploration redundant or too easy
+- Goal: do not make the sector feel small and trivial to traverse
+
+#### Functionality
+
+- Early-game: Gates will allow player to set up exploration staging areas
+- Mid-game: Jumping between colonies (1k crew, need to survey to find location)
 
