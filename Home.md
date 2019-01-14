@@ -9,6 +9,10 @@ Centuries ago, massive autonomous starships known as Gate Haulers laid out the g
 Recently, there have been unverified reports of a strange occurrence in a far-away system; a lone drone in orbit around a gate...and the unmistakable shimmer of an active portal.
 
 
-### Goal and Functionality
+### Goals and Functionality
 
-Goal: reduce tedium of repeating the same hyperspace routes to babysit colonies
+- Goal: reduce tedium of repeating the same hyperspace routes to babysit colonies.
+
+
+- Goal: do not disturb the overall gameplay loops, do not make exploration redundant or too easy
+
