@@ -1,6 +1,6 @@
 # Active Gates
 
-## Future Thoughts and Ideas
+## Thoughts and ideas for the future
 
 ### Readme Intro + Lore
 
@@ -9,28 +9,33 @@ Centuries ago, massive autonomous starships known as Gate Haulers laid out the g
 Recently, there have been unverified reports of a strange occurrence in a far-away system; a lone drone in orbit around a gate...and the unmistakable shimmer of an active portal.
 
 
-### Goals and Functionality
-
-#### Goals
+### Goals
 - Goal: reduce tedium of repeating the same hyperspace routes
 - Goal: do not disturb the overall gameplay loops, do not make exploration redundant or too easy
 - Goal: do not make the sector feel small and trivial to traverse
 
-#### Functionality
+### Summary
 
-- Early-game: Gates will allow player to set up exploration staging areas
-- Mid-game: Jumping between colonies (1k crew, need to survey to find location)
+- Early game: Gates will allow player to set up exploration staging areas
+- Mid game: Jumping between colonies (1k crew, need to survey to find location)
+- End game: Player is already god, let them set up some of their own jump gates wherever they want
 
-#### How
+### What the mod does (could do)
 
 TODO need some way to explain why nobody else seems to care about the newly active gate.
 
-**Phase 1 (early game):** Create a staging area for exploration introduce the mod by creating an event that leads the player to discover an active jump gate out near the fringe and then activates a jump gate in the Core. 
+#### Phase 1 (early game)
 
-**Phase 2 (mid game):** Allow player to activate 1 jump gate at a location of their choosing so they can get to their colonies more easily. 
+Create a staging area for exploration introduce the mod by creating an event that leads the player to discover an active jump gate out near the fringe and then activates a jump gate in the Core. 
+
+#### Phase 2 (mid game)
+
+Allow player to activate 1 jump gate at a location of their choosing so they can get to their colonies more easily. 
 
 <span style="color:orange">TO REVIEW - what about players who don't create colonies?</span> When player has a colony that delivers a net income of >25,000c in a month, they receive a new exploration mission. Upon arriving at the destination, they find the material required to reactivate a single jump gate.
 
-**Phase 3 (end game):** Allow player to haul jump gates to any location they want.
+#### Phase 3 (end game)
+
+Allow player to set up limited number of jump gates at any location they want. Player discoveres a few intact Gate Haulers and can tell them where to haul their gates.
 
 <span style="color:orange">TO REVIEW</span> What is considered lategame? 3 colonies making 30k+ each? Having a fleet supply cost of over 350 in a single month? Winning a solo fight where the enemy has a deployment cost of at least 100 supplies?
