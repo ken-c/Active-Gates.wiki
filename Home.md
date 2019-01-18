@@ -39,3 +39,5 @@ Allow player to activate 1 jump gate at a location of their choosing so they can
 Allow player to set up limited number of jump gates at any location they want. Player discoveres a few intact Gate Haulers and can tell them where to haul their gates.
 
 <span style="color:orange">TO REVIEW</span> What is considered lategame? 3 colonies making 30k+ each? Having a fleet supply cost of over 350 in a single month? Winning a solo fight where the enemy has a deployment cost of at least 100 supplies?
+
+KC: It seems like you want to allow arrangement of the existing gates (but I could be misreading this).  I would go even farther and either limit the number of times gates can be rearranged (e.g. single-use gate haulers), or just disallow gate rearrangement completely (too overpowering).  Definitely don't want to go down the road of a gate in every system.
