@@ -41,3 +41,4 @@ Allow player to set up limited number of jump gates at any location they want. P
 <span style="color:orange">TO REVIEW</span> What is considered lategame? 3 colonies making 30k+ each? Having a fleet supply cost of over 350 in a single month? Winning a solo fight where the enemy has a deployment cost of at least 100 supplies?
 
 @KC I made an issue for this article and moved the discussion there, where it'll be more readable.
+https://github.com/ken-c/Active-Gates/issues/5
