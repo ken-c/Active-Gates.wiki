@@ -36,8 +36,13 @@ Allow player to activate 1 jump gate at a location of their choosing so they can
 
 #### Phase 3 (end game)
 
-Allow player to set up limited number of jump gates at any location they want. Player discoveres a few intact Gate Haulers and can tell them where to haul their gates.
+Allow player to set up limited number of jump gates at any location they want. Player discovers a few intact Gate Haulers and can tell them where to haul their gates.
 
 <span style="color:orange">TO REVIEW</span> What is considered lategame? 3 colonies making 30k+ each? Having a fleet supply cost of over 350 in a single month? Winning a solo fight where the enemy has a deployment cost of at least 100 supplies?
 
 KC: It seems like you want to allow arrangement of the existing gates (but I could be misreading this).  I would go even farther and either limit the number of times gates can be rearranged (e.g. single-use gate haulers), or just disallow gate rearrangement completely (too overpowering).  Definitely don't want to go down the road of a gate in every system.
+
+DW: I was thinking more that the player finds eg 3 inactive Gate Haulers with functional gates, reactivates them, and they can (a single time) haul that gate anywhere the player wants. So, effectively, the player is able to "create" 3 (or however many) gates at any location.
+
+This means that, overall, the player gets: 1 random jump gate (early), 1 pre-placed jump gate (mid), and 3 "anywhere" jump gates (late). 
+Again, numbers TBD. Might be better with 2 pre-placed jump gates and 2 "anywhere" gates.
